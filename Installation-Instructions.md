@@ -1,5 +1,7 @@
 # Before Installation
 ## 1. Edit httpd.conf
+## 2. create db_root_password.txt
+Create the file "db_root_password.txt" with the password used to connect to the Database. The password will be loaded into the docker compose .yaml file as a secret
 
 Edit the file config-files/apache2/httpd.conf and uncomment the "timeout 600" line. This timeout has to be set during installation otherwise it will lead to gateway timeouts.
 
